@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project_two</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.20.0/jquery.validate.min.js" integrity="sha512-WMEKGZ7L5LWgaPeJtw9MBM4i5w5OSBlSjTjCtSnvFJGSVD26gE5+Td12qN5pvWXhuWaWcVwF++F7aqu9cvqP0A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  </head>
+  <body>
+    <div>
+      <form name="fname" id="fname">
+      <h1>Multiply or Add Numbers</h1>
+      <lable for="fnumber" style="margin-left: 57px;">Enter First Number:</lable>
+      <input type="text" class="fnumber1" id="fnumber"style="margin-right:22px" name="fnumber"  />
+      
+      <label for="snumber">Enter Second Number:</label>
+      <input type="text"  class="snumber2 "id="snumber" name="snumber"  style="margin-right: 47px;" />
+      
+      <label for="answer" >Answer:</label>
+      <input type="text" id="ans" name="ans" readonly  style="margin-right: 45px;"/>
+     
+      <br>
+      <input type="button" id="add" value="Add" style="width:60px" readonly />
+      <label>&nbsp; </label>
+      
+      
+      <input type="button" id="multiply" value="Multiply" readonly/>
+      <div id="message" style="margin-right: 70px;"></div><br>
+
+    </form>
+    </div>
+
+    <script src="js/script.js"></script>
+   
+    
+  </body>
+</html>
